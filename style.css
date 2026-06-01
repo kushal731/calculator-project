@@ -1,0 +1,64 @@
+/* Main container */
+#main-1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;              /* center vertically */
+    background-color: #cfcfcf;  /* page background */
+}
+
+/* Calculator body */
+#sub {
+    background-color: rgb(0, 0, 0);
+    border-radius: 15px;
+    padding: 20px;
+    width: 320px;border: 1px solid white;
+}
+
+/* Display area */
+#sub-1 {
+    background-color: #ffffff;
+    height: 30px;
+    width: 300px;
+    color: rgb(0, 0, 0);
+    font-size: 24px;
+    padding: 10px;
+    border-radius: 10px;
+    text-align: right;
+}
+
+/* Button rows */
+#sub-2, #sub-3, #sub-4, #sub-5, #sub-6 {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;   /* spacing from previous row */
+}
+
+/* Base button style */
+button {
+    flex: 1;                  /* equal width */
+    margin: 5px;              /* spacing between buttons */
+    height: 50px;
+    font-size: 20px;
+    border: 1px solid white;
+    border-radius: 10px;
+    background-color: #181717;
+    /* color: #eaeaea; */
+    color: #ffffff;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+button:hover {
+    
+    background-color: #9c9a9a;
+}
+#button_x:hover{
+    color: #ffffff;
+}
+
+/* Special operation colors */
+.btn-plus { background-color: #2ecc40; color: white; }
+.btn-minus { background-color: #ff4136; color: white; }
+.btn-divide { background-color: #0074d9; color: white; }
+.btn-multiply { background-color: #ffdc00; color: #333; }
